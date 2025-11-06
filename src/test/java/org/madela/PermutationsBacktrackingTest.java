@@ -11,7 +11,6 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class PermutationsBacktrackingTest {
 
     private Set<List<Integer>> toSetOfLists(List<List<Integer>> lists) {
-        // List.equals сравнивает поэлементно, так что Set<List<Integer>> подходит
         return new HashSet<>(lists);
     }
 

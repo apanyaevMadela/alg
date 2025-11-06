@@ -11,7 +11,8 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class BFSLevelOrderTest {
 
     private TreeNode buildTree(Integer... arr) {
-        if (arr.length == 0 || arr[0] == null) return null;
+        if (arr.length == 0 || arr[0] == null)
+            return null;
         TreeNode root = new TreeNode(arr[0]);
         Queue<TreeNode> q = new ArrayDeque<>();
         q.add(root);

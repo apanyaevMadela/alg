@@ -11,14 +11,15 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 class DFSRootToLeavesTest {
 
     private TreeNode buildTree(Integer... arr) {
-        if (arr.length == 0 || arr[0] == null) return null;
+        if (arr.length == 0 || arr[0] == null)
+            return null;
         TreeNode root = new TreeNode(arr[0]);
         Queue<TreeNode> q = new ArrayDeque<>();
         q.add(root);
         int i = 1;
         while (!q.isEmpty() && i < arr.length) {
             TreeNode cur = q.poll();
-            if (i < arr.length && arr[i] != null) {
+            if (arr[i] != null) {
                 cur.left = new TreeNode(arr[i]);
                 q.add(cur.left);
             }
